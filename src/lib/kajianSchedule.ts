@@ -11,8 +11,8 @@ export const kajianRutin = [
   { hari: 'Selasa', judul: 'Kitab Riyadhus Shalihin', waktu: "Ba'da Subuh" },
   { hari: 'Rabu', judul: 'Al-Qur\'an dan Terjemahan', waktu: "Ba'da Subuh" },
   { hari: 'Kamis', judul: 'Tarjih Tanya Jawab Agama', waktu: "Ba'da Subuh" },
-  { hari: 'Jumat', judul: 'Tanya Jawab Agama', waktu: "Ba'da Subuh" },
-  { hari: 'Sabtu', judul: 'Murojaah Al-Qur\'an', waktu: "Ba'da Subuh" },
+  { hari: 'Jumat', judul: 'Al-Qur\'an dan Terjemahan', waktu: "Ba'da Subuh" },
+  { hari: 'Sabtu', judul: 'Tafsir Ibnu Katsir', waktu: "Ba'da Subuh" },
 ];
 
 export const tpaSchedule = {
