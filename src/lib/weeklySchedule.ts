@@ -24,32 +24,32 @@ export interface DaySchedule {
 
 export const weeklySchedule: Record<string, DaySchedule> = {
   Senin: {
-    subuh: { utama: "Warta", badal: "Dewa Alfian", muadzin: "Warta" },
-    dzuhur: { utama: "Warta", badal: "Dewa Alfian", muadzin: "Warta" },
+    subuh: { utama: "Warta", badal: "Sulchan Hadi", muadzin: "Warta" },
+    dzuhur: { utama: "Warta", badal: "Sulchan Hadi", muadzin: "Warta" },
     ashar: { utama: "Sulchan Hadi", badal: "Warta", muadzin: "Warta" },
-    maghrib: { utama: "Warta", badal: "Dewa Alfian", muadzin: "Warta" },
-    isya: { utama: "Warta", badal: "Dewa Alfian", muadzin: "Warta" }
+    maghrib: { utama: "Warta", badal: "Azan Saleh", muadzin: "Warta" },
+    isya: { utama: "Warta", badal: "Azan Saleh", muadzin: "Warta" }
   },
   Selasa: {
     subuh: { utama: "Tedi Koswara", badal: "Warta", muadzin: "Warta" },
-    dzuhur: { utama: "Warta", badal: "Dewa Alfian", muadzin: "Warta" },
+    dzuhur: { utama: "Warta", badal: "Sulchan", muadzin: "Warta" },
     ashar: { utama: "Sulchan", badal: "Warta", muadzin: "Warta" },
     maghrib: { utama: "Warta", badal: "Warta", muadzin: "Warta" },
     isya: { utama: "Tedi Koswara", badal: "Warta", muadzin: "Warta" }
   },
   Rabu: {
-    subuh: { utama: "Syakir Abdullah", badal: "Sulchan", muadzin: "Warta" },
-    dzuhur: { utama: "Warta", badal: "Sulchan", muadzin: "Warta" },
-    ashar: { utama: "Warta", badal: "Sulchan", muadzin: "Warta" },
+    subuh: { utama: "Syakir Abdullah", badal: "Sulchan Hadi", muadzin: "Warta" },
+    dzuhur: { utama: "Warta", badal: "Sulchan Hadi", muadzin: "Warta" },
+    ashar: { utama: "Warta", badal: "Sulchan Hadi", muadzin: "Warta" },
     maghrib: { utama: "Syakir Abdullah", badal: "Warta", muadzin: "Warta" },
     isya: { utama: "Syakir Abdullah", badal: "Warta", muadzin: "Warta" }
   },
   Kamis: {
     subuh: { utama: "Kanda Putra", badal: "Warta", muadzin: "Warta" },
-    dzuhur: { utama: "Warta", badal: "Warta", muadzin: "Warta" },
+    dzuhur: { utama: "Warta", badal: "Sulchan Hadi", muadzin: "Warta" },
     ashar: { utama: "Sulchan Hadi", badal: "Warta", muadzin: "Warta" },
-    maghrib: { utama: "Warta ", badal: "Warta", muadzin: "Warta" },
-    isya: { utama: "Warta ", badal: "Warta", muadzin: "Warta" }
+    maghrib: { utama: "Warta ", badal: "Tedi Koswara", muadzin: "Warta" },
+    isya: { utama: "Warta ", badal: "Tedi Koswara", muadzin: "Warta" }
   },
   Jumat: {
     subuh: { utama: "Warta", badal: "Warta", muadzin: "Warta" },
