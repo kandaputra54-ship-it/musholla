@@ -14,7 +14,6 @@ export const PrayerCard = ({ label, time, currentTime, isUpcoming, utama }: Pray
   const activeUntil = addMinutes(time, 60);
   const isRunning = isAfter(currentTime, time) && isBefore(currentTime, activeUntil);
 
-  // Menentukan role & nama imam
   const role = label === 'Dzuhur' && utama === 'KHOTIB' ? 'Khatib' : 'Imam';
   const imamName = utama || '-';
 
@@ -22,13 +21,12 @@ export const PrayerCard = ({ label, time, currentTime, isUpcoming, utama }: Pray
     <div
       className={`
         relative flex flex-col items-center justify-center
-        h-[14rem] rounded-[24px] transition-all duration-700
-        backdrop-blur-3xl overflow-hidden px-2
+        h-[14rem] rounded-[24px] overflow-hidden px-2
         ${isRunning
-          ? 'bg-gradient-to-br from-[#FAED21]/30 to-transparent border-4 border-[#FAED21] scale-105 z-20'
+          ? 'bg-gradient-to-br from-[#52563a] to-[#242b61] border-4 border-[#FAED21] scale-105 z-20'
           : isUpcoming
-            ? 'bg-white/20 border-2 border-white/60 scale-[1.02] z-10'
-            : 'bg-white/10 border border-white/20'
+            ? 'bg-[#323b7a] border-2 border-white/60 scale-[1.02] z-10'
+            : 'bg-[#252c63]/90 border border-white/20'
         }
       `}
     >

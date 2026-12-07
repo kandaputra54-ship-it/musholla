@@ -1,12 +1,12 @@
 import type { NextConfig } from "next";
+import path from "path";
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
-
-  experimental: {
-    // TS belum tau properti ini, tapi Next.js tau
-    allowedDevOrigins: ["*"],
-  } as any,
+  allowedDevOrigins: ["*"],
+  turbopack: {
+    root: path.resolve(__dirname),
+  },
 };
 
 export default nextConfig;
